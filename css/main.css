@@ -1,0 +1,51 @@
+@charset "utf-8";
+
+/* Import Bulma CSS */
+@import "../node_modules/bulma/css/bulma.css";
+
+/* Custom styles */
+.button .icon:first-child:last-child {
+  margin-right: 3px;
+}
+
+.content h6 {
+  margin-bottom: 0.5rem;
+}
+
+.no-padding {
+  padding: 0;
+}
+
+.created-at {
+  font-weight: normal;
+  font-size: 0.75rem;
+  font-style: italic;
+  color: #4a4a4a;
+  margin-top: 0.25rem;
+}
+
+.window {
+  width: 512px;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.window-pane {
+  position: relative;
+  flex: 1 0 50%;
+  width: 50%;
+  margin: 0;
+  padding: 0;
+}
+
+.window-pane img {
+  display: block !important;
+}
+
+.image {
+  margin-top: 24px;
+}
