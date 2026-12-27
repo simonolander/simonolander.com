@@ -16,9 +16,7 @@ npm run dev
 
 #### Release
 
-```shell script
-npm run release
-```
+Deploying to `master` deploys a new version of the site.
 
 #### Ionicons
 
@@ -26,7 +24,7 @@ For browsing: https://ionic.io/ionicons/v4
 
 ## Hosting
 
-The site is hosted on AWS, in an S3 bucket. Apart from the release script in [create-release.yml](.github/workflows/create-release.yml), the following resources need to be created in AWS:
+The site is hosted on AWS, in an S3 bucket. The following resources need to be created in AWS:
 
 * An S3 bucket for hosting
 * An IAM user for CICD
