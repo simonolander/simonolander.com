@@ -21,7 +21,7 @@ npx playwright install chromium # first time only
 npm test
 ```
 
-Builds the site and runs smoke tests against the result in a browser. Also runs on every pull request.
+Builds the site and runs tests against the result in a browser. Also runs on every pull request.
 
 #### Release
 

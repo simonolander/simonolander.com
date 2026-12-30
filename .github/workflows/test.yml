@@ -1,14 +1,14 @@
 on:
   pull_request:
 
-name: Smoke tests
+name: Tests
 
 permissions:
   contents: read
 
 jobs:
   test:
-    name: Smoke tests
+    name: Tests
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

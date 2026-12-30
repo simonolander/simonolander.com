@@ -1,4 +1,4 @@
-// Smoke tests for the production build in dist/. Run with `npm test`, which builds first.
+// Tests for the production build in dist/. Run with `npm test`, which builds first.
 const { test, expect } = require('@playwright/test');
 const fs = require('node:fs');
 const path = require('node:path');
