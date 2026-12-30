@@ -14,6 +14,15 @@ npm run install
 npm run dev
 ```
 
+#### Test
+
+```shell script
+npx playwright install chromium # first time only
+npm test
+```
+
+Builds the site and runs tests against the result in a browser. Also runs on every pull request.
+
 #### Release
 
 Deploying to `master` deploys a new version of the site.
