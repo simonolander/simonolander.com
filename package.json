@@ -8,11 +8,13 @@
   "scripts": {
     "build": "parcel build index.html la-lettre.html",
     "dev": "parcel --port=3000 index.html la-lettre.html",
-    "clean": "rm -rf .parcel-cache dist node_modules"
+    "clean": "rm -rf .parcel-cache dist node_modules",
+    "pretest": "rm -rf dist && npm run build",
+    "test": "playwright test"
   },
   "devDependencies": {
+    "@playwright/test": "1.66.1",
     "bulma": "1.0.4",
     "parcel": "2.16.4"
-  },
-  "dependencies": {}
+  }
 }
